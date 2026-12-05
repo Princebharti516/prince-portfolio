@@ -5,10 +5,10 @@ export const skillCategories = [
     id: "frontend",
     title: "Frontend Development",
     icon: "monitor",
-    items: ["HTML5", "CSS3", "Responsive Web Design", "Tailwind CSS", "React.js"],
+    items: ["HTML5", "CSS3", "Responsive Web Design", "Tailwind CSS", "React.js", "React Router", "Redux Toolkit"],
   },
-  { id: "backend", title: "Backend Development", icon: "server", items: ["Node.js", "Express.js"] },
-  { id: "databases", title: "Databases", icon: "database", items: ["MongoDB"] },
+  { id: "backend", title: "Backend Development", icon: "server", items: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"] },
+  { id: "databases", title: "Databases", icon: "database", items: ["MongoDB", "Mongoose"] },
   {
     id: "tools",
     title: "Developer Tools",
@@ -32,7 +32,7 @@ export const learningFocus = [
   {
     title: "MERN Stack",
     icon: "layers",
-    text: "Progressively exploring React, Node.js, Express.js, and MongoDB.",
+    text: "Building on my MERN internship with React, Node.js, Express.js, and MongoDB.",
   },
 ];
 

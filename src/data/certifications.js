@@ -2,6 +2,14 @@
 // Set `available: false` (or leave `file` empty) to show a "not yet added" placeholder.
 export const certifications = [
   {
+    id: "eduskills-mern",
+    title: "MERN Full Stack Development + Project — Internship Completion Letter",
+    issuer: "EduSkills Academy (AICTE endorsed)",
+    date: "October – December 2026",
+    file: "/certificates/eduskills-mern.pdf",
+    available: true,
+  },
+  {
     id: "codehelp-cpp",
     title: "Basics of C++ Programming",
     issuer: "CodeHelp (Love Babbar)",
@@ -25,5 +33,13 @@ export const certifications = [
     file: "/certificates/aicte-eduskills.pdf",
     available: true,
   },
-  
+  {
+    // Listed on your resume. Add the PDF to /public/certificates, then set file + available: true to enable viewing.
+    id: "stp-web-diploma",
+    title: "Web Development Diploma Certificate",
+    issuer: "STP Computer Education",
+    date: "2023 – 2024",
+    file: "",
+    available: false,
+  },
 ];
